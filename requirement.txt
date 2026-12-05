@@ -1,0 +1,29 @@
+# FastAPI Project Dependencies
+
+# Core Framework & Server
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+# Pydantic pinned to avoid Windows Smart App Control blocking newer unverified 3.14 wheels
+pydantic==2.13.5
+pydantic-core==2.46.5
+
+# HTTP Requests & Web Scraping
+requests>=2.28.0
+beautifulsoup4>=4.12.0
+
+# Database & Environment Configuration
+SQLAlchemy>=2.0.0
+python-dotenv>=1.0.0
+
+# Authentication & Security (JWT & OAuth2)
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.0
+
+# Middleware & File Uploads
+slowapi>=0.1.9
+python-multipart>=0.0.6
+
+# Testing
+httpx>=0.24.0
+pytest>=7.0.0
